@@ -11,7 +11,7 @@ Harvests crops within a 9x9 area surrounding the farmer 2 blocks above.
 ### Placement
 ![Placement Diagram](http://i.imgur.com/dUYJVt6.png)
 ![Placement Diagram](http://i.imgur.com/GJRQ5N1.png)
-A diagram of where you can place the harvester can be seen above.
+A diagram of where the harvester can be placed can be seen above.
 ### GUI
 ![GUI Diagram](http://i.imgur.com/V5oe4LR.png)
 ![GUI Diagram](http://i.imgur.com/aTAytA4.png)
