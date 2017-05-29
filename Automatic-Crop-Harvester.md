@@ -1,8 +1,8 @@
 * Boring info
   * Block id: **autofarm:block_harvester**
-  * Tool: Wooden pickaxe+
-  * Has inventory: yes
-  * Takes power: RF and Forge Energy
+  * Tool: **Wooden pickaxe+**
+  * Has inventory: **Yes**
+  * Takes power: **RF and Forge Energy**
 
 ## Function
 Harvests crops within a 9x9 area surrounding the farmer 2 blocks above.
