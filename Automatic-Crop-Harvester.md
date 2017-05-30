@@ -7,6 +7,12 @@
 ## Function
 Harvests crops within a 9x9 area surrounding the farmer 2 blocks above.
 
+## Crafting
+The crafting recipe is pretty cheap, and very simple:
+![Crafting recipe](http://i.imgur.com/DhWRKh5.png)
+![Crafting recipe](http://i.imgur.com/r1ICuHM.png)
+Don't worry, you can use your diamond hoe first.
+
 ## Usage
 ### Placement
 The harvester does not place anything on its own, it can only harvest crops that have already been planted. When a crop is harvested, it is automatically replanted, though.
