@@ -9,6 +9,7 @@ Harvests crops within a 9x9 area surrounding the farmer 2 blocks above.
 
 ## Usage
 ### Placement
+The harvester does not place anything on its own, it can only harvest crops that have already been planted. When a crop is harvested, it is automatically replanted, though.
 ![Placement Diagram](http://i.imgur.com/dUYJVt6.png)
 ![Placement Diagram](http://i.imgur.com/GJRQ5N1.png)
 A diagram of where the harvester can be placed can be seen above.
